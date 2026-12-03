@@ -1,0 +1,17 @@
+{
+  "brief": "Entrants write one line of at most 280 characters: the excuse the microwave offers when the food comes out cold but the plate has been turning the whole time. Entries go to make.fun's house judge, which sets them against each other two at a time and picks the funnier line, weighing how squarely it hits the microwave's excuse first, then surprise, deadpan nerve, one-line economy and the appliance's own voice. Keep it short, sharp and kitchen friendly; the winning line is the one reward takes.",
+  "candidates": [
+    {
+      "id": "A",
+      "text": "Your heat request is ticket #47 in my queue \u2014 the spinning was just me keeping you on hold."
+    },
+    {
+      "id": "B",
+      "text": "The heat's warranty expired Tuesday \u2014 the spinning is the courtesy car while it's in the shop."
+    },
+    {
+      "id": "C",
+      "text": "I heated your soup in the timeline next door \u2014 yours only got the spinning."
+    }
+  ]
+}
